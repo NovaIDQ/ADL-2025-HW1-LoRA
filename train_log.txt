@@ -1,0 +1,146 @@
+﻿python : W1105 16:10:02.355000 35316 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will
+ not work for triton kernels
+At line:15 char:2355
++ ... irror.com"; python code/script/train.py --model_name_or_path Qwen/Qwe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1105 16:10:02.... triton kernels:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and
+ faster downloads.
+C:\Users\Lenovo\AppData\Roaming\Python\Python312\site-packages\huggingface_hub\file_download.py:149: UserWarning: `hugg
+ingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not supp
+ort them in D:\hf\_cache\hub\models--Qwen--Qwen3-4B. Caching files will still work but in a degraded version that might
+ require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environ
+ment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In ord
+er to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-
+device-for-development
+  warnings.warn(message)
+C:\Users\Lenovo\AppData\Roaming\Python\Python312\site-packages\huggingface_hub\file_download.py:149: UserWarning: `hugg
+ingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not supp
+ort them in D:\hf\_cache\hub. Caching files will still work but in a degraded version that might require more space on 
+your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more
+ details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In ord
+er to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-
+device-for-development
+  warnings.warn(message)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Auto-detected: using bf16 (Ampere or newer GPU)
+
+============================================================
+Loading tokenizer from Qwen/Qwen3-4B
+============================================================
+
+============================================================
+Loading model with 4-bit quantization
+============================================================
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files:  33%|███▎      | 1/3 [00:27<00:54, 27.00s/it]
+Fetching 3 files:  67%|██████▋   | 2/3 [04:41<02:40, 160.74s/it]
+Fetching 3 files: 100%|██████████| 3/3 [11:08<00:00, 264.29s/it]
+Fetching 3 files: 100%|██████████| 3/3 [11:08<00:00, 222.96s/it]
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:01<07:05,  1.07s/it]
+Loading weights:   1%|          | 3/398 [00:01<02:15,  2.92it/s]
+Loading weights:   1%|▏         | 5/398 [00:01<01:15,  5.18it/s]
+Loading weights:   4%|▎         | 14/398 [00:01<00:20, 18.46it/s]
+Loading weights:   5%|▍         | 19/398 [00:01<00:15, 23.73it/s]
+Loading weights:   6%|▋         | 25/398 [00:01<00:12, 30.96it/s]
+Loading weights:   8%|▊         | 30/398 [00:01<00:10, 34.22it/s]
+Loading weights:   9%|▉         | 37/398 [00:01<00:09, 37.98it/s]
+Loading weights:  11%|█         | 44/398 [00:02<00:07, 44.75it/s]
+Loading weights:  13%|█▎        | 50/398 [00:02<00:08, 41.07it/s]
+Loading weights:  15%|█▍        | 58/398 [00:02<00:07, 46.40it/s]
+Loading weights:  16%|█▌        | 64/398 [00:02<00:07, 44.16it/s]
+Loading weights:  18%|█▊        | 70/398 [00:02<00:07, 41.57it/s]
+Loading weights:  19%|█▉        | 75/398 [00:02<00:07, 42.51it/s]
+Loading weights:  20%|██        | 80/398 [00:02<00:07, 42.33it/s]
+Loading weights:  21%|██▏       | 85/398 [00:03<00:07, 39.91it/s]
+Loading weights:  23%|██▎       | 91/398 [00:03<00:07, 42.50it/s]
+Loading weights:  24%|██▍       | 96/398 [00:03<00:07, 39.64it/s]
+Loading weights:  26%|██▌       | 102/398 [00:03<00:07, 42.07it/s]
+Loading weights:  27%|██▋       | 107/398 [00:03<00:07, 40.71it/s]
+Loading weights:  28%|██▊       | 113/398 [00:03<00:06, 44.39it/s]
+Loading weights:  30%|██▉       | 118/398 [00:03<00:06, 44.39it/s]
+Loading weights:  31%|███       | 124/398 [00:03<00:05, 46.34it/s]
+Loading weights:  32%|███▏      | 129/398 [00:04<00:06, 44.26it/s]
+Loading weights:  34%|███▍      | 135/398 [00:04<00:05, 47.70it/s]
+Loading weights:  35%|███▌      | 140/398 [00:04<00:06, 41.75it/s]
+Loading weights:  37%|███▋      | 146/398 [00:04<00:05, 42.88it/s]
+Loading weights:  38%|███▊      | 151/398 [00:04<00:05, 41.43it/s]
+Loading weights:  39%|███▉      | 157/398 [00:04<00:05, 45.83it/s]
+Loading weights:  41%|████      | 162/398 [00:04<00:05, 45.55it/s]
+Loading weights:  42%|████▏     | 168/398 [00:04<00:04, 48.48it/s]
+Loading weights:  43%|████▎     | 173/398 [00:05<00:04, 45.17it/s]
+Loading weights:  45%|████▍     | 179/398 [00:05<00:04, 46.95it/s]
+Loading weights:  46%|████▌     | 184/398 [00:05<00:04, 46.15it/s]
+Loading weights:  48%|████▊     | 190/398 [00:05<00:04, 46.64it/s]
+Loading weights:  49%|████▉     | 195/398 [00:05<00:05, 39.26it/s]
+Loading weights:  51%|█████     | 201/398 [00:05<00:04, 41.58it/s]
+Loading weights:  52%|█████▏    | 206/398 [00:05<00:04, 40.76it/s]
+Loading weights:  53%|█████▎    | 212/398 [00:05<00:04, 42.99it/s]
+Loading weights:  55%|█████▍    | 217/398 [00:06<00:04, 40.22it/s]
+Loading weights:  56%|█████▌    | 223/398 [00:06<00:04, 41.54it/s]
+Loading weights:  57%|█████▋    | 228/398 [00:06<00:04, 39.61it/s]
+Loading weights:  59%|█████▉    | 234/398 [00:06<00:03, 41.19it/s]
+Loading weights:  60%|██████    | 239/398 [00:06<00:04, 39.15it/s]
+Loading weights:  62%|██████▏   | 245/398 [00:06<00:03, 40.16it/s]
+Loading weights:  63%|██████▎   | 250/398 [00:06<00:03, 38.26it/s]
+Loading weights:  64%|██████▍   | 256/398 [00:07<00:03, 39.81it/s]
+Loading weights:  65%|██████▌   | 260/398 [00:07<00:03, 36.69it/s]
+Loading weights:  67%|██████▋   | 267/398 [00:07<00:03, 36.31it/s]
+Loading weights:  68%|██████▊   | 271/398 [00:07<00:04, 31.74it/s]
+Loading weights:  70%|██████▉   | 278/398 [00:07<00:03, 33.85it/s]
+Loading weights:  71%|███████   | 282/398 [00:07<00:03, 30.66it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:08<00:03, 33.45it/s]
+Loading weights:  74%|███████▎  | 293/398 [00:08<00:03, 31.46it/s]
+Loading weights:  75%|███████▌  | 300/398 [00:08<00:02, 36.53it/s]
+Loading weights:  76%|███████▋  | 304/398 [00:08<00:02, 34.46it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:08<00:02, 38.18it/s]
+Loading weights:  79%|███████▉  | 315/398 [00:08<00:02, 35.80it/s]
+Loading weights:  81%|████████  | 322/398 [00:08<00:01, 39.53it/s]
+Loading weights:  82%|████████▏ | 326/398 [00:09<00:01, 36.79it/s]
+Loading weights:  84%|████████▎ | 333/398 [00:09<00:01, 40.14it/s]
+Loading weights:  85%|████████▍ | 337/398 [00:09<00:01, 37.00it/s]
+Loading weights:  86%|████████▋ | 344/398 [00:09<00:01, 41.01it/s]
+Loading weights:  88%|████████▊ | 349/398 [00:09<00:01, 39.36it/s]
+Loading weights:  89%|████████▉ | 355/398 [00:09<00:01, 40.16it/s]
+Loading weights:  90%|█████████ | 360/398 [00:09<00:00, 38.53it/s]
+Loading weights:  92%|█████████▏| 366/398 [00:10<00:00, 38.11it/s]
+Loading weights:  93%|█████████▎| 370/398 [00:10<00:00, 34.21it/s]
+Loading weights:  95%|█████████▍| 377/398 [00:10<00:00, 38.42it/s]
+Loading weights:  96%|█████████▌| 381/398 [00:10<00:00, 35.59it/s]
+Loading weights:  97%|█████████▋| 388/398 [00:10<00:00, 39.40it/s]
+Loading weights:  98%|█████████▊| 392/398 [00:10<00:00, 36.61it/s]
+Loading weights: 100%|██████████| 398/398 [00:10<00:00, 36.57it/s]
+trainable params: 16,515,072 || all params: 4,038,983,168 || trainable%: 0.4089
+
+============================================================
+Loading training data from data/train.json
+============================================================
+Loaded 10000 samples from data/train.json
+Training dataset size: 10000
+
+Sample training text:
+----------------------------------------
+<|im_start|>system
+You are a helpful assistant that translates between Classical Chinese (文言文) and Vernacular Chinese (白话文). Always output only the translation result without any extra explanation.<|im_end|>
+<|im_start|>user
+翻译成白话文
+和与妃张辞别，张曰： 吉凶当相随，终不独生活也。<|im_end|>
+<|im_start|>assistant
+孙和与张氏告别，张氏说
+----------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6ae95674587ab63feeb6bf4d\r
+11000000\code\script\train.py", line 329, in <module>
+    main()
+  File "C:\Users\Lenovo\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6ae95674587ab63feeb6bf4d\r
+11000000\code\script\train.py", line 264, in main
+    training_args = TrainingArguments(
+                    ^^^^^^^^^^^^^^^^^^
+TypeError: TrainingArguments.__init__() got an unexpected keyword argument 'warmup_ratio'

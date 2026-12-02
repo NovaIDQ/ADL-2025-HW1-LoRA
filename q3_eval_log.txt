@@ -1,0 +1,421 @@
+﻿python : W1202 16:08:38.135000 28264 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will
+ not work for triton kernels
+所在位置 行:15 字符: 1832
++ ... FFLINE="1"; python code/script/q3_eval.py --output q3_result.json --g ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1202 16:08:38.... triton kernels:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading base model (4-bit)...
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:01<07:47,  1.61s/it]
+Loading weights:   1%|          | 2/291 [00:03<07:29,  1.55s/it]
+Loading weights:   1%|▏         | 4/291 [00:03<03:11,  1.50it/s]
+Loading weights:   2%|▏         | 5/291 [00:03<02:21,  2.02it/s]
+Loading weights:   2%|▏         | 6/291 [00:03<01:48,  2.63it/s]
+Loading weights:   4%|▍         | 13/291 [00:03<00:32,  8.58it/s]
+Loading weights:   5%|▌         | 15/291 [00:04<00:33,  8.30it/s]
+Loading weights:   8%|▊         | 22/291 [00:04<00:19, 13.78it/s]
+Loading weights:   8%|▊         | 24/291 [00:04<00:22, 11.93it/s]
+Loading weights:  11%|█         | 31/291 [00:04<00:15, 16.90it/s]
+Loading weights:  12%|█▏        | 34/291 [00:05<00:17, 15.11it/s]
+Loading weights:  14%|█▎        | 40/291 [00:05<00:13, 18.14it/s]
+Loading weights:  15%|█▍        | 43/291 [00:05<00:15, 16.00it/s]
+Loading weights:  17%|█▋        | 49/291 [00:05<00:12, 18.77it/s]
+Loading weights:  18%|█▊        | 52/291 [00:06<00:14, 16.53it/s]
+Loading weights:  20%|█▉        | 58/291 [00:06<00:12, 19.17it/s]
+Loading weights:  21%|██        | 60/291 [00:06<00:16, 14.43it/s]
+Loading weights:  22%|██▏       | 65/291 [00:06<00:11, 19.20it/s]
+Loading weights:  23%|██▎       | 68/291 [00:07<00:14, 15.17it/s]
+Loading weights:  24%|██▍       | 71/291 [00:07<00:14, 15.47it/s]
+Loading weights:  26%|██▌       | 76/291 [00:07<00:13, 16.30it/s]
+Loading weights:  27%|██▋       | 78/291 [00:07<00:17, 12.09it/s]
+Loading weights:  28%|██▊       | 82/291 [00:08<00:13, 15.25it/s]
+Loading weights:  29%|██▉       | 85/291 [00:08<00:13, 15.32it/s]
+Loading weights:  30%|██▉       | 87/291 [00:08<00:17, 11.72it/s]
+Loading weights:  32%|███▏      | 92/291 [00:08<00:11, 17.05it/s]
+Loading weights:  33%|███▎      | 95/291 [00:09<00:14, 13.64it/s]
+Loading weights:  33%|███▎      | 97/291 [00:09<00:14, 13.35it/s]
+Loading weights:  35%|███▍      | 101/291 [00:09<00:10, 17.33it/s]
+Loading weights:  36%|███▌      | 104/291 [00:09<00:13, 13.69it/s]
+Loading weights:  36%|███▋      | 106/291 [00:09<00:13, 13.38it/s]
+Loading weights:  37%|███▋      | 109/291 [00:09<00:11, 15.93it/s]
+Loading weights:  38%|███▊      | 112/291 [00:10<00:11, 15.00it/s]
+Loading weights:  39%|███▉      | 114/291 [00:10<00:15, 11.24it/s]
+Loading weights:  41%|████      | 119/291 [00:10<00:10, 16.96it/s]
+Loading weights:  42%|████▏     | 122/291 [00:10<00:12, 13.57it/s]
+Loading weights:  43%|████▎     | 124/291 [00:11<00:12, 13.22it/s]
+Loading weights:  44%|████▎     | 127/291 [00:11<00:10, 15.99it/s]
+Loading weights:  45%|████▍     | 130/291 [00:11<00:10, 16.05it/s]
+Loading weights:  45%|████▌     | 132/291 [00:11<00:13, 11.86it/s]
+Loading weights:  47%|████▋     | 137/291 [00:11<00:08, 17.81it/s]
+Loading weights:  48%|████▊     | 140/291 [00:12<00:10, 13.94it/s]
+Loading weights:  49%|████▉     | 143/291 [00:12<00:10, 14.61it/s]
+Loading weights:  51%|█████     | 148/291 [00:12<00:09, 15.04it/s]
+Loading weights:  52%|█████▏    | 150/291 [00:12<00:11, 11.90it/s]
+Loading weights:  53%|█████▎    | 154/291 [00:13<00:08, 15.72it/s]
+Loading weights:  54%|█████▍    | 157/291 [00:13<00:08, 15.79it/s]
+Loading weights:  55%|█████▍    | 160/291 [00:13<00:10, 13.10it/s]
+Loading weights:  56%|█████▌    | 163/291 [00:13<00:08, 15.58it/s]
+Loading weights:  57%|█████▋    | 166/291 [00:13<00:07, 15.73it/s]
+Loading weights:  58%|█████▊    | 168/291 [00:14<00:10, 11.83it/s]
+Loading weights:  59%|█████▉    | 172/291 [00:14<00:07, 16.08it/s]
+Loading weights:  60%|██████    | 175/291 [00:14<00:07, 15.92it/s]
+Loading weights:  61%|██████    | 178/291 [00:14<00:09, 12.40it/s]
+Loading weights:  63%|██████▎   | 182/291 [00:14<00:06, 16.23it/s]
+Loading weights:  64%|██████▎   | 185/291 [00:15<00:08, 13.18it/s]
+Loading weights:  64%|██████▍   | 187/291 [00:15<00:08, 12.98it/s]
+Loading weights:  66%|██████▌   | 191/291 [00:15<00:05, 17.19it/s]
+Loading weights:  67%|██████▋   | 194/291 [00:15<00:07, 13.52it/s]
+Loading weights:  67%|██████▋   | 196/291 [00:16<00:07, 13.26it/s]
+Loading weights:  68%|██████▊   | 199/291 [00:16<00:05, 16.05it/s]
+Loading weights:  69%|██████▉   | 202/291 [00:16<00:05, 16.21it/s]
+Loading weights:  70%|███████   | 204/291 [00:16<00:08, 10.72it/s]
+Loading weights:  71%|███████▏  | 208/291 [00:16<00:05, 14.52it/s]
+Loading weights:  73%|███████▎  | 211/291 [00:17<00:05, 15.21it/s]
+Loading weights:  73%|███████▎  | 213/291 [00:17<00:06, 11.55it/s]
+Loading weights:  75%|███████▍  | 218/291 [00:17<00:04, 17.32it/s]
+Loading weights:  76%|███████▌  | 221/291 [00:17<00:05, 13.84it/s]
+Loading weights:  77%|███████▋  | 224/291 [00:17<00:04, 14.62it/s]
+Loading weights:  79%|███████▊  | 229/291 [00:18<00:03, 16.03it/s]
+Loading weights:  79%|███████▉  | 231/291 [00:18<00:04, 12.46it/s]
+Loading weights:  81%|████████  | 236/291 [00:18<00:03, 17.65it/s]
+Loading weights:  82%|████████▏ | 239/291 [00:18<00:03, 14.17it/s]
+Loading weights:  83%|████████▎ | 242/291 [00:19<00:03, 14.95it/s]
+Loading weights:  85%|████████▍ | 247/291 [00:19<00:02, 16.17it/s]
+Loading weights:  86%|████████▌ | 249/291 [00:19<00:03, 12.34it/s]
+Loading weights:  87%|████████▋ | 254/291 [00:19<00:02, 17.31it/s]
+Loading weights:  88%|████████▊ | 257/291 [00:20<00:02, 13.96it/s]
+Loading weights:  89%|████████▉ | 259/291 [00:20<00:02, 13.70it/s]
+Loading weights:  90%|█████████ | 263/291 [00:20<00:01, 17.70it/s]
+Loading weights:  91%|█████████▏| 266/291 [00:20<00:01, 13.88it/s]
+Loading weights:  92%|█████████▏| 268/291 [00:20<00:01, 13.39it/s]
+Loading weights:  93%|█████████▎| 271/291 [00:21<00:01, 16.12it/s]
+Loading weights:  94%|█████████▍| 274/291 [00:21<00:01, 16.16it/s]
+Loading weights:  95%|█████████▍| 276/291 [00:21<00:01, 11.68it/s]
+Loading weights:  96%|█████████▌| 280/291 [00:21<00:00, 15.84it/s]
+Loading weights:  97%|█████████▋| 283/291 [00:21<00:00, 14.59it/s]
+Loading weights:  98%|█████████▊| 285/291 [00:22<00:00, 10.98it/s]
+Loading weights: 100%|█████████▉| 290/291 [00:22<00:00, 16.54it/s]
+Loading weights: 100%|██████████| 291/291 [00:22<00:00, 12.99it/s]
+Loading LoRA adapter from q3_adapter_checkpoint
+
+q3:   0%|          | 0/250 [00:00<?, ?sample/s][transformers] Both `max_new_tokens` (=64) and `max_length`(=4096) seem 
+to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https
+://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenizatio
+n post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctua
+tion). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_eve
+n_though_it_will_corrupt_output=True to force cleanup anyway.
+
+q3:   0%|          | 1/250 [00:02<11:05,  2.67s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   1%|          | 2/250 [00:04<09:56,  2.41s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   1%|          | 3/250 [00:07<10:43,  2.61s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   2%|▏         | 4/250 [00:10<11:22,  2.77s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   2%|▏         | 5/250 [00:13<10:36,  2.60s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   2%|▏         | 6/250 [00:15<10:03,  2.48s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   3%|▎         | 7/250 [00:17<10:12,  2.52s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   3%|▎         | 8/250 [00:21<12:04,  2.99s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   4%|▎         | 9/250 [00:25<12:39,  3.15s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=409
+6) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information
+. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   4%|▍         | 10/250 [00:28<12:56,  3.24s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   4%|▍         | 11/250 [00:36<17:56,  4.50s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   5%|▍         | 12/250 [00:39<16:16,  4.10s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   5%|▌         | 13/250 [00:43<15:49,  4.01s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   6%|▌         | 14/250 [00:45<13:32,  3.44s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   6%|▌         | 15/250 [00:47<12:15,  3.13s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   6%|▋         | 16/250 [00:50<11:30,  2.95s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   7%|▋         | 17/250 [00:52<10:58,  2.83s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   7%|▋         | 18/250 [00:55<10:43,  2.77s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   8%|▊         | 19/250 [00:57<09:44,  2.53s/sample][transformers] Both `max_new_tokens` (=64) and `max_length`(=40
+96) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more informatio
+n. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+q3:   8%|▊         | 20/250 [01:00<09:48,  2.56s/sample]
+q3:   8%|▊         | 21/250 [01:00<07:19,  1.92s/sample]
+q3:   9%|▉         | 22/250 [01:01<05:51,  1.54s/sample]
+q3:   9%|▉         | 23/250 [01:01<04:44,  1.25s/sample]
+q3:  10%|▉         | 24/250 [01:02<03:41,  1.02sample/s]
+q3:  10%|█         | 25/250 [01:02<03:05,  1.21sample/s]
+q3:  10%|█         | 26/250 [01:02<02:30,  1.49sample/s]
+q3:  11%|█         | 27/250 [01:03<02:14,  1.65sample/s]
+q3:  11%|█         | 28/250 [01:03<01:53,  1.95sample/s]
+q3:  12%|█▏        | 29/250 [01:03<01:46,  2.07sample/s]
+q3:  12%|█▏        | 30/250 [01:04<01:34,  2.33sample/s]
+q3:  12%|█▏        | 31/250 [01:04<01:24,  2.60sample/s]
+q3:  13%|█▎        | 32/250 [01:04<01:17,  2.83sample/s]
+q3:  13%|█▎        | 33/250 [01:05<01:20,  2.71sample/s]
+q3:  14%|█▎        | 34/250 [01:05<01:20,  2.68sample/s]
+q3:  14%|█▍        | 35/250 [01:05<01:13,  2.92sample/s]
+q3:  14%|█▍        | 36/250 [01:06<01:08,  3.13sample/s]
+q3:  15%|█▍        | 37/250 [01:06<01:05,  3.27sample/s]
+q3:  15%|█▌        | 38/250 [01:06<01:09,  3.05sample/s]
+q3:  16%|█▌        | 39/250 [01:07<01:05,  3.23sample/s]
+q3:  16%|█▌        | 40/250 [01:07<01:02,  3.33sample/s]
+q3:  16%|█▋        | 41/250 [01:07<01:01,  3.41sample/s]
+q3:  17%|█▋        | 42/250 [01:07<00:59,  3.51sample/s]
+q3:  17%|█▋        | 43/250 [01:08<00:57,  3.59sample/s]
+q3:  18%|█▊        | 44/250 [01:08<01:03,  3.22sample/s]
+q3:  18%|█▊        | 45/250 [01:08<01:07,  3.04sample/s]
+q3:  18%|█▊        | 46/250 [01:09<01:03,  3.20sample/s]
+q3:  19%|█▉        | 47/250 [01:09<01:00,  3.36sample/s]
+q3:  19%|█▉        | 48/250 [01:09<01:04,  3.12sample/s]
+q3:  20%|█▉        | 49/250 [01:10<01:00,  3.35sample/s]
+q3:  20%|██        | 50/250 [01:10<00:57,  3.49sample/s]
+q3:  20%|██        | 51/250 [01:10<01:03,  3.12sample/s]
+q3:  21%|██        | 52/250 [01:10<00:57,  3.42sample/s]
+q3:  21%|██        | 53/250 [01:11<00:59,  3.30sample/s]
+q3:  22%|██▏       | 54/250 [01:11<01:00,  3.24sample/s]
+q3:  22%|██▏       | 55/250 [01:11<00:54,  3.58sample/s]
+q3:  22%|██▏       | 56/250 [01:12<00:57,  3.35sample/s]
+q3:  23%|██▎       | 57/250 [01:12<00:51,  3.72sample/s]
+q3:  23%|██▎       | 58/250 [01:12<00:48,  3.98sample/s]
+q3:  24%|██▎       | 59/250 [01:12<00:49,  3.84sample/s]
+q3:  24%|██▍       | 60/250 [01:13<00:50,  3.73sample/s]
+q3:  24%|██▍       | 61/250 [01:13<00:51,  3.69sample/s]
+q3:  25%|██▍       | 62/250 [01:13<00:46,  4.07sample/s]
+q3:  25%|██▌       | 63/250 [01:13<00:42,  4.37sample/s]
+q3:  26%|██▌       | 64/250 [01:14<00:44,  4.19sample/s]
+q3:  26%|██▌       | 65/250 [01:14<00:41,  4.48sample/s]
+q3:  26%|██▋       | 66/250 [01:14<00:43,  4.26sample/s]
+q3:  27%|██▋       | 67/250 [01:14<00:40,  4.53sample/s]
+q3:  27%|██▋       | 68/250 [01:14<00:38,  4.73sample/s]
+q3:  28%|██▊       | 69/250 [01:15<00:37,  4.87sample/s]
+q3:  28%|██▊       | 70/250 [01:15<00:35,  5.02sample/s]
+q3:  28%|██▊       | 71/250 [01:15<00:34,  5.12sample/s]
+q3:  29%|██▉       | 72/250 [01:15<00:38,  4.60sample/s]
+q3:  29%|██▉       | 73/250 [01:15<00:36,  4.82sample/s]
+q3:  30%|██▉       | 74/250 [01:16<00:35,  4.93sample/s]
+q3:  30%|███       | 75/250 [01:16<00:34,  5.08sample/s]
+q3:  30%|███       | 76/250 [01:16<00:40,  4.27sample/s]
+q3:  31%|███       | 77/250 [01:16<00:37,  4.61sample/s]
+q3:  31%|███       | 78/250 [01:16<00:35,  4.87sample/s]
+q3:  32%|███▏      | 79/250 [01:17<00:33,  5.08sample/s]
+q3:  32%|███▏      | 80/250 [01:17<00:32,  5.19sample/s]
+q3:  32%|███▏      | 81/250 [01:17<00:32,  5.27sample/s]
+q3:  33%|███▎      | 82/250 [01:17<00:35,  4.77sample/s]
+q3:  33%|███▎      | 83/250 [01:17<00:33,  5.02sample/s]
+q3:  34%|███▎      | 84/250 [01:18<00:32,  5.11sample/s]
+q3:  34%|███▍      | 85/250 [01:18<00:31,  5.19sample/s]
+q3:  34%|███▍      | 86/250 [01:18<00:30,  5.30sample/s]
+q3:  35%|███▍      | 87/250 [01:18<00:34,  4.71sample/s]
+q3:  35%|███▌      | 88/250 [01:18<00:32,  4.92sample/s]
+q3:  36%|███▌      | 89/250 [01:19<00:31,  5.04sample/s]
+q3:  36%|███▌      | 90/250 [01:19<00:31,  5.12sample/s]
+q3:  36%|███▋      | 91/250 [01:19<00:36,  4.34sample/s]
+q3:  37%|███▋      | 92/250 [01:19<00:34,  4.64sample/s]
+q3:  37%|███▋      | 93/250 [01:19<00:31,  4.92sample/s]
+q3:  38%|███▊      | 94/250 [01:20<00:30,  5.13sample/s]
+q3:  38%|███▊      | 95/250 [01:20<00:29,  5.23sample/s]
+q3:  38%|███▊      | 96/250 [01:20<00:33,  4.62sample/s]
+q3:  39%|███▉      | 97/250 [01:20<00:36,  4.19sample/s]
+q3:  39%|███▉      | 98/250 [01:21<00:36,  4.15sample/s]
+q3:  40%|███▉      | 99/250 [01:21<00:36,  4.12sample/s]
+q3:  40%|████      | 100/250 [01:21<00:33,  4.52sample/s]
+q3:  40%|████      | 101/250 [01:21<00:30,  4.86sample/s]
+q3:  41%|████      | 102/250 [01:21<00:29,  5.05sample/s]
+q3:  41%|████      | 103/250 [01:22<00:28,  5.23sample/s]
+q3:  42%|████▏     | 104/250 [01:22<00:27,  5.39sample/s]
+q3:  42%|████▏     | 105/250 [01:22<00:26,  5.48sample/s]
+q3:  42%|████▏     | 106/250 [01:22<00:26,  5.51sample/s]
+q3:  43%|████▎     | 107/250 [01:22<00:28,  4.93sample/s]
+q3:  43%|████▎     | 108/250 [01:23<00:27,  5.12sample/s]
+q3:  44%|████▎     | 109/250 [01:23<00:26,  5.25sample/s]
+q3:  44%|████▍     | 110/250 [01:23<00:26,  5.34sample/s]
+q3:  44%|████▍     | 111/250 [01:23<00:25,  5.43sample/s]
+q3:  45%|████▍     | 112/250 [01:23<00:25,  5.48sample/s]
+q3:  45%|████▌     | 113/250 [01:23<00:24,  5.51sample/s]
+q3:  46%|████▌     | 114/250 [01:24<00:27,  4.89sample/s]
+q3:  46%|████▌     | 115/250 [01:24<00:26,  5.07sample/s]
+q3:  46%|████▋     | 116/250 [01:24<00:25,  5.23sample/s]
+q3:  47%|████▋     | 117/250 [01:24<00:24,  5.35sample/s]
+q3:  47%|████▋     | 118/250 [01:24<00:24,  5.31sample/s]
+q3:  48%|████▊     | 119/250 [01:25<00:24,  5.32sample/s]
+q3:  48%|████▊     | 120/250 [01:25<00:24,  5.27sample/s]
+q3:  48%|████▊     | 121/250 [01:25<00:27,  4.64sample/s]
+q3:  49%|████▉     | 122/250 [01:25<00:26,  4.79sample/s]
+q3:  49%|████▉     | 123/250 [01:25<00:25,  4.92sample/s]
+q3:  50%|████▉     | 124/250 [01:26<00:24,  5.05sample/s]
+q3:  50%|█████     | 125/250 [01:26<00:24,  5.16sample/s]
+q3:  50%|█████     | 126/250 [01:26<00:23,  5.20sample/s]
+q3:  51%|█████     | 127/250 [01:26<00:26,  4.62sample/s]
+q3:  51%|█████     | 128/250 [01:26<00:25,  4.79sample/s]
+q3:  52%|█████▏    | 129/250 [01:27<00:27,  4.38sample/s]
+q3:  52%|█████▏    | 130/250 [01:27<00:28,  4.19sample/s]
+q3:  52%|█████▏    | 131/250 [01:27<00:29,  4.07sample/s]
+q3:  53%|█████▎    | 132/250 [01:27<00:26,  4.39sample/s]
+q3:  53%|█████▎    | 133/250 [01:28<00:25,  4.66sample/s]
+q3:  54%|█████▎    | 134/250 [01:28<00:23,  4.87sample/s]
+q3:  54%|█████▍    | 135/250 [01:28<00:29,  3.84sample/s]
+q3:  54%|█████▍    | 136/250 [01:28<00:27,  4.19sample/s]
+q3:  55%|█████▍    | 137/250 [01:29<00:25,  4.50sample/s]
+q3:  55%|█████▌    | 138/250 [01:29<00:23,  4.71sample/s]
+q3:  56%|█████▌    | 139/250 [01:29<00:22,  4.89sample/s]
+q3:  56%|█████▌    | 140/250 [01:29<00:22,  4.98sample/s]
+q3:  56%|█████▋    | 141/250 [01:29<00:21,  5.03sample/s]
+q3:  57%|█████▋    | 142/250 [01:30<00:21,  5.10sample/s]
+q3:  57%|█████▋    | 143/250 [01:30<00:24,  4.29sample/s]
+q3:  58%|█████▊    | 144/250 [01:30<00:23,  4.57sample/s]
+q3:  58%|█████▊    | 145/250 [01:30<00:22,  4.74sample/s]
+q3:  58%|█████▊    | 146/250 [01:30<00:21,  4.90sample/s]
+q3:  59%|█████▉    | 147/250 [01:31<00:20,  5.01sample/s]
+q3:  59%|█████▉    | 148/250 [01:31<00:20,  5.06sample/s]
+q3:  60%|█████▉    | 149/250 [01:31<00:19,  5.07sample/s]
+q3:  60%|██████    | 150/250 [01:31<00:19,  5.14sample/s]
+q3:  60%|██████    | 151/250 [01:31<00:19,  5.15sample/s]
+q3:  61%|██████    | 152/250 [01:32<00:18,  5.22sample/s]
+q3:  61%|██████    | 153/250 [01:32<00:21,  4.60sample/s]
+q3:  62%|██████▏   | 154/250 [01:32<00:20,  4.77sample/s]
+q3:  62%|██████▏   | 155/250 [01:32<00:19,  4.92sample/s]
+q3:  62%|██████▏   | 156/250 [01:32<00:18,  5.06sample/s]
+q3:  63%|██████▎   | 157/250 [01:33<00:21,  4.32sample/s]
+q3:  63%|██████▎   | 158/250 [01:33<00:22,  4.11sample/s]
+q3:  64%|██████▎   | 159/250 [01:33<00:22,  4.04sample/s]
+q3:  64%|██████▍   | 160/250 [01:33<00:20,  4.45sample/s]
+q3:  64%|██████▍   | 161/250 [01:34<00:20,  4.26sample/s]
+q3:  65%|██████▍   | 162/250 [01:34<00:19,  4.62sample/s]
+q3:  65%|██████▌   | 163/250 [01:34<00:17,  4.91sample/s]
+q3:  66%|██████▌   | 164/250 [01:34<00:16,  5.10sample/s]
+q3:  66%|██████▌   | 165/250 [01:34<00:16,  5.28sample/s]
+q3:  66%|██████▋   | 166/250 [01:35<00:15,  5.31sample/s]
+q3:  67%|██████▋   | 167/250 [01:35<00:15,  5.34sample/s]
+q3:  67%|██████▋   | 168/250 [01:35<00:15,  5.46sample/s]
+q3:  68%|██████▊   | 169/250 [01:35<00:14,  5.44sample/s]
+q3:  68%|██████▊   | 170/250 [01:35<00:14,  5.45sample/s]
+q3:  68%|██████▊   | 171/250 [01:35<00:14,  5.48sample/s]
+q3:  69%|██████▉   | 172/250 [01:36<00:14,  5.50sample/s]
+q3:  69%|██████▉   | 173/250 [01:36<00:16,  4.62sample/s]
+q3:  70%|██████▉   | 174/250 [01:36<00:17,  4.41sample/s]
+q3:  70%|███████   | 175/250 [01:36<00:15,  4.70sample/s]
+q3:  70%|███████   | 176/250 [01:37<00:16,  4.39sample/s]
+q3:  71%|███████   | 177/250 [01:37<00:17,  4.25sample/s]
+q3:  71%|███████   | 178/250 [01:37<00:15,  4.61sample/s]
+q3:  72%|███████▏  | 179/250 [01:37<00:14,  4.91sample/s]
+q3:  72%|███████▏  | 180/250 [01:38<00:15,  4.63sample/s]
+q3:  72%|███████▏  | 181/250 [01:38<00:14,  4.91sample/s]
+q3:  73%|███████▎  | 182/250 [01:38<00:13,  5.14sample/s]
+q3:  73%|███████▎  | 183/250 [01:38<00:12,  5.23sample/s]
+q3:  74%|███████▎  | 184/250 [01:38<00:12,  5.28sample/s]
+q3:  74%|███████▍  | 185/250 [01:38<00:12,  5.34sample/s]
+q3:  74%|███████▍  | 186/250 [01:39<00:13,  4.78sample/s]
+q3:  75%|███████▍  | 187/250 [01:39<00:12,  4.97sample/s]
+q3:  75%|███████▌  | 188/250 [01:39<00:13,  4.52sample/s]
+q3:  76%|███████▌  | 189/250 [01:39<00:14,  4.29sample/s]
+q3:  76%|███████▌  | 190/250 [01:40<00:12,  4.63sample/s]
+q3:  76%|███████▋  | 191/250 [01:40<00:12,  4.84sample/s]
+q3:  77%|███████▋  | 192/250 [01:40<00:13,  4.25sample/s]
+q3:  77%|███████▋  | 193/250 [01:40<00:12,  4.55sample/s]
+q3:  78%|███████▊  | 194/250 [01:40<00:11,  4.83sample/s]
+q3:  78%|███████▊  | 195/250 [01:41<00:11,  4.95sample/s]
+q3:  78%|███████▊  | 196/250 [01:41<00:10,  5.04sample/s]
+q3:  79%|███████▉  | 197/250 [01:41<00:10,  5.15sample/s]
+q3:  79%|███████▉  | 198/250 [01:41<00:11,  4.60sample/s]
+q3:  80%|███████▉  | 199/250 [01:41<00:10,  4.76sample/s]
+q3:  80%|████████  | 200/250 [01:42<00:10,  4.88sample/s]
+q3:  80%|████████  | 201/250 [01:42<00:09,  5.00sample/s]
+q3:  81%|████████  | 202/250 [01:42<00:10,  4.54sample/s]
+q3:  81%|████████  | 203/250 [01:42<00:09,  4.72sample/s]
+q3:  82%|████████▏ | 204/250 [01:42<00:09,  4.94sample/s]
+q3:  82%|████████▏ | 205/250 [01:43<00:09,  4.50sample/s]
+q3:  82%|████████▏ | 206/250 [01:43<00:09,  4.78sample/s]
+q3:  83%|████████▎ | 207/250 [01:43<00:08,  4.96sample/s]
+q3:  83%|████████▎ | 208/250 [01:43<00:08,  5.07sample/s]
+q3:  84%|████████▎ | 209/250 [01:43<00:07,  5.15sample/s]
+q3:  84%|████████▍ | 210/250 [01:44<00:07,  5.19sample/s]
+q3:  84%|████████▍ | 211/250 [01:44<00:07,  5.15sample/s]
+q3:  85%|████████▍ | 212/250 [01:44<00:07,  5.12sample/s]
+q3:  85%|████████▌ | 213/250 [01:44<00:07,  5.04sample/s]
+q3:  86%|████████▌ | 214/250 [01:44<00:07,  5.03sample/s]
+q3:  86%|████████▌ | 215/250 [01:45<00:06,  5.04sample/s]
+q3:  86%|████████▋ | 216/250 [01:45<00:06,  5.02sample/s]
+q3:  87%|████████▋ | 217/250 [01:45<00:06,  5.04sample/s]
+q3:  87%|████████▋ | 218/250 [01:45<00:06,  5.03sample/s]
+q3:  88%|████████▊ | 219/250 [01:45<00:06,  4.99sample/s]
+q3:  88%|████████▊ | 220/250 [01:46<00:05,  5.02sample/s]
+q3:  88%|████████▊ | 221/250 [01:46<00:06,  4.22sample/s]
+q3:  89%|████████▉ | 222/250 [01:46<00:06,  4.46sample/s]
+q3:  89%|████████▉ | 223/250 [01:46<00:06,  4.18sample/s]
+q3:  90%|████████▉ | 224/250 [01:47<00:05,  4.39sample/s]
+q3:  90%|█████████ | 225/250 [01:47<00:05,  4.52sample/s]
+q3:  90%|█████████ | 226/250 [01:47<00:05,  4.66sample/s]
+q3:  91%|█████████ | 227/250 [01:47<00:05,  4.00sample/s]
+q3:  91%|█████████ | 228/250 [01:48<00:05,  4.27sample/s]
+q3:  92%|█████████▏| 229/250 [01:48<00:04,  4.46sample/s]
+q3:  92%|█████████▏| 230/250 [01:48<00:04,  4.60sample/s]
+q3:  92%|█████████▏| 231/250 [01:48<00:04,  4.68sample/s]
+q3:  93%|█████████▎| 232/250 [01:49<00:04,  4.01sample/s]
+q3:  93%|█████████▎| 233/250 [01:49<00:03,  4.27sample/s]
+q3:  94%|█████████▎| 234/250 [01:49<00:03,  4.48sample/s]
+q3:  94%|█████████▍| 235/250 [01:49<00:03,  4.15sample/s]
+q3:  94%|█████████▍| 236/250 [01:49<00:03,  3.93sample/s]
+q3:  95%|█████████▍| 237/250 [01:50<00:03,  4.21sample/s]
+q3:  95%|█████████▌| 238/250 [01:50<00:02,  4.40sample/s]
+q3:  96%|█████████▌| 239/250 [01:50<00:02,  4.12sample/s]
+q3:  96%|█████████▌| 240/250 [01:50<00:02,  3.74sample/s]
+q3:  96%|█████████▋| 241/250 [01:51<00:02,  4.08sample/s]
+q3:  97%|█████████▋| 242/250 [01:51<00:01,  4.40sample/s]
+q3:  97%|█████████▋| 243/250 [01:51<00:01,  4.58sample/s]
+q3:  98%|█████████▊| 244/250 [01:51<00:01,  4.76sample/s]
+q3:  98%|█████████▊| 245/250 [01:51<00:01,  4.87sample/s]
+q3:  98%|█████████▊| 246/250 [01:52<00:00,  4.40sample/s]
+q3:  99%|█████████▉| 247/250 [01:52<00:00,  4.59sample/s]
+q3:  99%|█████████▉| 248/250 [01:52<00:00,  4.76sample/s]
+q3: 100%|█████████▉| 249/250 [01:52<00:00,  4.84sample/s]
+q3: 100%|██████████| 250/250 [01:53<00:00,  4.90sample/s]
+q3: 100%|██████████| 250/250 [01:53<00:00,  2.21sample/s]
+Q3 overall PPL = 2.9431, avg = 3.4352
+Saved q3_result.json and q3_output.json

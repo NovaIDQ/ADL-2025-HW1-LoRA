@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+
+# 模型权重与训练中间态（体积大，可用 train.py / q3_train.py 重新生成）
+*.safetensors
+*.pt
+*.bin
+checkpoint-*/
+
+# 误克隆的空目录
+QLoRA-fine-tune-for-classical-Chinese-and-vernacular-translation/

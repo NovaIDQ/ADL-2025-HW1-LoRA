@@ -1,0 +1,8 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "adapter_path": null,
+  "valid_samples": 250,
+  "total_output_tokens": 6278,
+  "overall_ppl": 50.8275,
+  "average_ppl": 1524.157
+}

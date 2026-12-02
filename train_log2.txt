@@ -1,0 +1,120 @@
+﻿python : W1105 16:29:40.543000 23920 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will
+ not work for triton kernels
+At line:15 char:2355
++ ... irror.com"; python code/script/train.py --model_name_or_path Qwen/Qwe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1105 16:29:40.... triton kernels:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Auto-detected: using bf16 (Ampere or newer GPU)
+
+============================================================
+Loading tokenizer from Qwen/Qwen3-4B
+============================================================
+
+============================================================
+Loading model with 4-bit quantization
+============================================================
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:01<07:02,  1.06s/it]
+Loading weights:   1%|          | 3/398 [00:01<02:11,  2.99it/s]
+Loading weights:   1%|▏         | 5/398 [00:01<01:14,  5.24it/s]
+Loading weights:   4%|▎         | 14/398 [00:01<00:20, 18.55it/s]
+Loading weights:   5%|▍         | 18/398 [00:01<00:17, 21.67it/s]
+Loading weights:   6%|▋         | 25/398 [00:01<00:12, 30.07it/s]
+Loading weights:   8%|▊         | 30/398 [00:01<00:11, 32.35it/s]
+Loading weights:   9%|▉         | 36/398 [00:01<00:09, 37.55it/s]
+Loading weights:  10%|█         | 41/398 [00:02<00:09, 38.96it/s]
+Loading weights:  12%|█▏        | 47/398 [00:02<00:08, 43.56it/s]
+Loading weights:  13%|█▎        | 52/398 [00:02<00:08, 43.20it/s]
+Loading weights:  15%|█▍        | 58/398 [00:02<00:07, 46.55it/s]
+Loading weights:  16%|█▌        | 63/398 [00:02<00:07, 44.54it/s]
+Loading weights:  17%|█▋        | 69/398 [00:02<00:06, 47.56it/s]
+Loading weights:  19%|█▊        | 74/398 [00:02<00:07, 46.20it/s]
+Loading weights:  20%|██        | 80/398 [00:02<00:06, 47.47it/s]
+Loading weights:  21%|██▏       | 85/398 [00:02<00:06, 45.18it/s]
+Loading weights:  23%|██▎       | 91/398 [00:03<00:06, 45.74it/s]
+Loading weights:  24%|██▍       | 96/398 [00:03<00:07, 42.15it/s]
+Loading weights:  26%|██▌       | 102/398 [00:03<00:06, 45.01it/s]
+Loading weights:  27%|██▋       | 107/398 [00:03<00:06, 44.36it/s]
+Loading weights:  28%|██▊       | 113/398 [00:03<00:05, 48.24it/s]
+Loading weights:  30%|██▉       | 118/398 [00:03<00:06, 46.52it/s]
+Loading weights:  31%|███       | 124/398 [00:03<00:05, 49.27it/s]
+Loading weights:  32%|███▏      | 129/398 [00:03<00:05, 47.51it/s]
+Loading weights:  34%|███▍      | 135/398 [00:04<00:05, 49.35it/s]
+Loading weights:  35%|███▌      | 140/398 [00:04<00:05, 45.39it/s]
+Loading weights:  37%|███▋      | 146/398 [00:04<00:05, 47.50it/s]
+Loading weights:  38%|███▊      | 151/398 [00:04<00:05, 46.44it/s]
+Loading weights:  39%|███▉      | 157/398 [00:04<00:04, 49.75it/s]
+Loading weights:  41%|████      | 163/398 [00:04<00:04, 48.18it/s]
+Loading weights:  42%|████▏     | 168/398 [00:04<00:04, 48.26it/s]
+Loading weights:  43%|████▎     | 173/398 [00:04<00:04, 46.09it/s]
+Loading weights:  45%|████▍     | 179/398 [00:04<00:04, 48.93it/s]
+Loading weights:  46%|████▌     | 184/398 [00:05<00:04, 48.08it/s]
+Loading weights:  48%|████▊     | 190/398 [00:05<00:04, 50.05it/s]
+Loading weights:  49%|████▉     | 196/398 [00:05<00:04, 48.34it/s]
+Loading weights:  51%|█████     | 202/398 [00:05<00:04, 46.17it/s]
+Loading weights:  53%|█████▎    | 209/398 [00:05<00:03, 50.19it/s]
+Loading weights:  54%|█████▍    | 215/398 [00:05<00:04, 41.62it/s]
+Loading weights:  56%|█████▌    | 223/398 [00:05<00:03, 46.98it/s]
+Loading weights:  57%|█████▋    | 228/398 [00:06<00:03, 46.21it/s]
+Loading weights:  59%|█████▉    | 234/398 [00:06<00:03, 48.65it/s]
+Loading weights:  60%|██████    | 240/398 [00:06<00:03, 47.11it/s]
+Loading weights:  62%|██████▏   | 246/398 [00:06<00:03, 45.78it/s]
+Loading weights:  63%|██████▎   | 251/398 [00:06<00:03, 46.28it/s]
+Loading weights:  64%|██████▍   | 256/398 [00:06<00:03, 46.57it/s]
+Loading weights:  66%|██████▌   | 261/398 [00:06<00:03, 42.36it/s]
+Loading weights:  67%|██████▋   | 267/398 [00:06<00:03, 43.26it/s]
+Loading weights:  68%|██████▊   | 272/398 [00:07<00:03, 40.63it/s]
+Loading weights:  70%|██████▉   | 278/398 [00:07<00:02, 41.67it/s]
+Loading weights:  71%|███████   | 283/398 [00:07<00:02, 39.74it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:07<00:02, 40.75it/s]
+Loading weights:  74%|███████▍  | 294/398 [00:07<00:02, 39.00it/s]
+Loading weights:  75%|███████▌  | 300/398 [00:07<00:02, 40.13it/s]
+Loading weights:  77%|███████▋  | 305/398 [00:07<00:02, 36.89it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:08<00:02, 36.71it/s]
+Loading weights:  79%|███████▉  | 315/398 [00:08<00:02, 32.30it/s]
+Loading weights:  81%|████████  | 322/398 [00:08<00:02, 34.55it/s]
+Loading weights:  82%|████████▏ | 326/398 [00:08<00:02, 33.15it/s]
+Loading weights:  84%|████████▎ | 333/398 [00:08<00:01, 37.60it/s]
+Loading weights:  85%|████████▍ | 337/398 [00:08<00:01, 35.26it/s]
+Loading weights:  86%|████████▋ | 344/398 [00:08<00:01, 39.00it/s]
+Loading weights:  87%|████████▋ | 348/398 [00:09<00:01, 35.91it/s]
+Loading weights:  89%|████████▉ | 355/398 [00:09<00:01, 40.04it/s]
+Loading weights:  90%|█████████ | 360/398 [00:09<00:00, 38.64it/s]
+Loading weights:  92%|█████████▏| 366/398 [00:09<00:00, 40.33it/s]
+Loading weights:  93%|█████████▎| 371/398 [00:09<00:00, 38.94it/s]
+Loading weights:  95%|█████████▍| 377/398 [00:09<00:00, 40.47it/s]
+Loading weights:  96%|█████████▌| 382/398 [00:09<00:00, 36.93it/s]
+Loading weights:  97%|█████████▋| 388/398 [00:10<00:00, 35.71it/s]
+Loading weights:  98%|█████████▊| 392/398 [00:10<00:00, 30.18it/s]
+Loading weights: 100%|█████████▉| 397/398 [00:10<00:00, 33.81it/s]
+Loading weights: 100%|██████████| 398/398 [00:10<00:00, 38.07it/s]
+trainable params: 16,515,072 || all params: 4,038,983,168 || trainable%: 0.4089
+
+============================================================
+Loading training data from data/train.json
+============================================================
+Loaded 10000 samples from data/train.json
+Training dataset size: 10000
+
+Sample training text:
+----------------------------------------
+<|im_start|>system
+You are a helpful assistant that translates between Classical Chinese (文言文) and Vernacular Chinese (白话文). Always output only the translation result without any extra explanation.<|im_end|>
+<|im_start|>user
+翻译成白话文
+和与妃张辞别，张曰： 吉凶当相随，终不独生活也。<|im_end|>
+<|im_start|>assistant
+孙和与张氏告别，张氏说
+----------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6ae95674587ab63feeb6bf4d\r
+11000000\code\script\train.py", line 329, in <module>
+    main()
+  File "C:\Users\Lenovo\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6ae95674587ab63feeb6bf4d\r
+11000000\code\script\train.py", line 291, in main
+    trainer = SFTTrainer(
+              ^^^^^^^^^^^
+TypeError: SFTTrainer.__init__() got an unexpected keyword argument 'tokenizer'

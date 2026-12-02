@@ -1,0 +1,8 @@
+﻿skip existing model-00001-of-00004.safetensors
+start model-00002-of-00004.safetensors 4768.183441162109 MB
+OK model-00002-of-00004.safetensors 4768MB
+start model-00003-of-00004.safetensors 4688.182998657227 MB
+OK model-00003-of-00004.safetensors 4688MB
+start model-00004-of-00004.safetensors 1114.0396041870117 MB
+OK model-00004-of-00004.safetensors 1114MB
+ALL DONE D:\hf\llama3_taiwan_8b

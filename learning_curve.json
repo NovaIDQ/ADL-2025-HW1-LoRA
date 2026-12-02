@@ -1,0 +1,29 @@
+[
+  {
+    "label": "base",
+    "adapter": null,
+    "valid_samples": 250,
+    "total_output_tokens": 6278,
+    "overall_ppl": 50.8275,
+    "average_ppl": 1524.157,
+    "median_ppl": 63.8317
+  },
+  {
+    "label": "step-1000",
+    "adapter": "adapter_checkpoint/checkpoint-1000",
+    "valid_samples": 250,
+    "total_output_tokens": 6278,
+    "overall_ppl": 2.4446,
+    "average_ppl": 3.7708,
+    "median_ppl": 2.1005
+  },
+  {
+    "label": "step-1250",
+    "adapter": "adapter_checkpoint",
+    "valid_samples": 250,
+    "total_output_tokens": 6278,
+    "overall_ppl": 2.3749,
+    "average_ppl": 3.2009,
+    "median_ppl": 2.0394
+  }
+]
